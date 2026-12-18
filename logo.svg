@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C026D3"/><stop offset="0.55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6D58A"/><stop offset="1" stop-color="#E8B85A"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- hat cone with a bent tip -->
+  <path filter="url(#glow)" fill="url(#hat)" d="M112 268 C150 210 178 150 198 92 C206 70 222 52 250 46 C268 43 284 50 292 62 C276 58 262 62 254 74 C244 92 246 150 262 208 C270 236 282 256 292 268 Z"/>
+  <!-- hat band -->
+  <path fill="#E8B85A" d="M120 256 C170 246 236 246 286 256 L292 268 C236 258 170 258 112 268 Z" opacity="0.95"/>
+  <!-- crescent moon brim -->
+  <path filter="url(#softglow)" fill="url(#moon)" d="M64 270 C120 300 280 300 336 270 C330 312 270 334 200 334 C130 334 70 312 64 270 Z M92 286 C140 306 260 306 308 286 C292 310 250 320 200 320 C150 320 108 310 92 286 Z" fill-rule="evenodd"/>
+  <!-- star on hat -->
+  <path filter="url(#softglow)" fill="#F6D58A" d="M208 170 l7 17 18 2 -14 11 5 18 -16 -10 -16 10 5 -18 -14 -11 18 -2 Z"/>
+  <!-- pixel sparkles (arcade) -->
+  <g fill="#C026D3" filter="url(#softglow)">
+    <rect x="96" y="140" width="10" height="10"/><rect x="86" y="150" width="10" height="10"/><rect x="106" y="150" width="10" height="10"/><rect x="96" y="160" width="10" height="10"/>
+  </g>
+  <g fill="#8B5CF6" filter="url(#softglow)">
+    <rect x="310" y="120" width="8" height="8"/><rect x="302" y="128" width="8" height="8"/><rect x="318" y="128" width="8" height="8"/><rect x="310" y="136" width="8" height="8"/>
+  </g>
+  <rect x="330" y="200" width="6" height="6" fill="#E8B85A"/>
+  <rect x="72" y="220" width="6" height="6" fill="#E8B85A"/>
+</svg>
